@@ -584,7 +584,7 @@ function PlayfieldSkin.createSkyInputLabelSprite(skin)
     -- custom skin specific inits
     else
 
-        sprite = Scene.createSprite(get_skin_path(id, SKIN_NAMES.TrackExtraCriticalLine), 'default', 'background', xy(0.5, 0.5), 'repeat')
+        sprite = Scene.createSprite(get_skin_path(id, SKIN_NAMES.SkyInputLabel), 'default', 'background', xy(0.5, 0.5), 'repeat')
         SetDefaultValues(
             sprite,
             {
