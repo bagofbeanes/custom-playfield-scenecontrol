@@ -2,8 +2,6 @@ local constants = require 'custom_playfield.util.constants'
 
 local ID_DEFAULT = 'editor' -- by default, playfield elements will use the skin set in the editor
 local SKIN_PATH = 'custom_playfield/skins/'
--- in current arccreate release, criticalline is positioned wrong and causes the sc to mess up criticalline placement, this fixes that
-local CRITICALLINE_COMPAT_OFFSET = GetDefaultValue(Scene.track.translationZ) - GetDefaultValue(Scene.track.criticalLine2.translationY)
 
 local SKIN_NAMES = {
     TrackBody = 'trbo',
@@ -208,7 +206,7 @@ function PlayfieldSkin.createTrackCriticalLineSprite(skin)
     SetDefaultValues(
         sprite,
         {
-            translationX = 0, translationY = 0, translationZ = CRITICALLINE_COMPAT_OFFSET,
+            translationX = 0, translationY = 0, translationZ = 0,
             rotationX = 90, rotationY = 0, rotationZ = 0,
 
             colorR = 255, colorG = 255, colorB = 255, 
@@ -399,7 +397,7 @@ function PlayfieldSkin.createTrackExtraCriticalLineSprite(skin)
     SetDefaultValues(
         sprite,
         {
-            translationX = 0, translationY = 0, translationZ = CRITICALLINE_COMPAT_OFFSET,
+            translationX = 0, translationY = 0, translationZ = 0,
             rotationX = 90, rotationY = 0, rotationZ = 0,
 
             colorR = 255, colorG = 255, colorB = 255, 
